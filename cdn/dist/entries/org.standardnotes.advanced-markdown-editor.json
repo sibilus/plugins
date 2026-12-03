@@ -6,11 +6,9 @@
   "spellcheckControl": true,
   "note_type": "markdown",
   "file_type": "md",
-  "showInGallery": true,
   "identifier": "org.sibilus.advanced-markdown-editor",
   "version": "1.9.0",
   "url": "https://sibilus.github.io/plugins/cdn/dist/static/org.standardnotes.advanced-markdown-editor/dist/index.html",
   "latest_url": "https://sibilus.github.io/plugins/cdn/dist/entries/org.standardnotes.advanced-markdown-editor.json",
-  "publisher": "Standard Notes Community",
   "description": "A fully featured Markdown editor that supports live preview, a styling toolbar, and split pane support."
 }
