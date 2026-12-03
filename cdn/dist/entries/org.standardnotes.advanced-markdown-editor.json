@@ -1,5 +1,5 @@
 {
-  "name": "Markdown",
+  "name": "Custom Markdown",
   "content_type": "SN|Component",
   "main": "dist/index.html",
   "area": "editor-editor",
@@ -7,13 +7,10 @@
   "note_type": "markdown",
   "file_type": "md",
   "showInGallery": true,
-  "identifier": "org.standardnotes.advanced-markdown-editor",
+  "identifier": "org.sibilus.advanced-markdown-editor",
   "version": "1.9.0",
-  "url": "https://standardnotes.github.io/plugins/cdn/dist/static/org.standardnotes.advanced-markdown-editor/dist/index.html",
-  "download_url": "https://standardnotes.github.io/plugins/cdn/dist/zips/org.standardnotes.advanced-markdown-editor.zip",
-  "latest_url": "https://standardnotes.github.io/plugins/cdn/dist/entries/org.standardnotes.advanced-markdown-editor.json",
+  "url": "https://sibilus.github.io/plugins/cdn/dist/static/org.standardnotes.advanced-markdown-editor/dist/index.html",
+  "latest_url": "https://sibilus.github.io/plugins/cdn/dist/entries/org.standardnotes.advanced-markdown-editor.json",
   "publisher": "Standard Notes Community",
-  "description": "A fully featured Markdown editor that supports live preview, a styling toolbar, and split pane support.",
-  "base64Hash": "6662ac4d096533dffd6756922c70ceabfc9280f19d6abc30574c3631a9607bf8",
-  "binaryHash": "605f3cc561063e43cda661b1b90c0460958a322af0d647cf3450af518028c226"
+  "description": "A fully featured Markdown editor that supports live preview, a styling toolbar, and split pane support."
 }
